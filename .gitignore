@@ -25,3 +25,5 @@ coverage/
 *.log
 .DS_Store
 Thumbs.db
+
+supabase/migrations/backup_before_cleanup_*/
